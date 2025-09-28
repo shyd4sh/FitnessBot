@@ -15,6 +15,7 @@ namespace FitnessBot
         public static string DatabaseName => "fitness.db";
     }
 }
+```
 
 **Замените `your_bot_token`** на реальный токен от BotFather
 **База данных** создастся автоматически с именем `fitness.db`
